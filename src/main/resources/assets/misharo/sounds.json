@@ -1,0 +1,52 @@
+{
+  "misharo_ambient": {
+    "category": "neutral",
+    "subtitle": "subtitle.misharo.misharo_ambient",
+    "sounds": [
+      {
+        "name": "misharo:misharo_ambient",
+        "stream": false
+      }
+    ]
+  },
+  "misharo_hurt": {
+    "category": "neutral",
+    "subtitle": "subtitle.misharo.misharo_hurt",
+    "sounds": [
+      {
+        "name": "misharo:misharo_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "misharo_death": {
+    "category": "neutral",
+    "subtitle": "subtitle.misharo.misharo_death",
+    "sounds": [
+      {
+        "name": "misharo:misharo_death",
+        "stream": false
+      }
+    ]
+  },
+  "misharo_summon": {
+    "category": "neutral",
+    "subtitle": "subtitle.misharo.misharo_summon",
+    "sounds": [
+      {
+        "name": "misharo:misharo_summon",
+        "stream": false
+      }
+    ]
+  },
+  "misharo_level_up": {
+    "category": "neutral",
+    "subtitle": "subtitle.misharo.misharo_level_up",
+    "sounds": [
+      {
+        "name": "misharo:misharo_level_up",
+        "stream": false
+      }
+    ]
+  }
+}
